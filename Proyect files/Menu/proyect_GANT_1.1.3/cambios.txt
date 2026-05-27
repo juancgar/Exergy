@@ -1,0 +1,7 @@
+.version modificada adolfo
+. se agrego la barra de vida
+. se agrego el porcentaje de daño y la vida del jugador en las variables globales y el GUI
+.se agrego el sistema de pausa en el objeo pause y el GUI
+.se agrego nuevos objetos duplicados del menu en una carpeta pausa
+
+**** no agregar el objeto pausa al maapa*****
